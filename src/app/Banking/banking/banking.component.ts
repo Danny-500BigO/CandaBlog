@@ -1,0 +1,28 @@
+import { Component } from '@angular/core';
+import { Router } from '@angular/router';
+import { CommonModule, Location } from '@angular/common';
+
+@Component({
+  selector: 'app-banking',
+  imports: [],
+  templateUrl: './banking.component.html',
+  styleUrl: './banking.component.css'
+})
+export class BankingComponent {
+  constructor(private location: Location, private router: Router){
+
+  }
+
+  ngOnInit(){
+
+  }
+
+  back(){
+    this.location.back();
+
+  }
+
+  next() {
+    this.router.navigate(['/licence']);
+  }
+}
